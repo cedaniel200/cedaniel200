@@ -3,13 +3,13 @@
 **Desarrollador de software** · Medellín, Colombia
 
 Ingeniero de Sistemas con 14 años construyendo software: backend en Java, C# y Python, arquitectura
-hexagonal, microservicios y DDD. Lidero equipos técnicos, diseño frameworks de automatización y
-exploro cómo los modelos y los agentes están cambiando la forma de escribir y probar software. Me
-interesan las decisiones explícitas: código que se entiende, pruebas que documentan el comportamiento
-y READMEs que explican el porqué.
+hexagonal, microservicios y DDD. Trabajo con TDD, BDD y SDD, lidero equipos técnicos, diseño frameworks
+de automatización y exploro cómo los modelos y los agentes están cambiando la forma de escribir y
+probar software. Me interesan las decisiones explícitas: código que se entiende, pruebas que documentan
+el comportamiento y READMEs que explican el porqué.
 
 **Stack:** Java · Kotlin · C# · Python · Spring Boot · TypeScript · Docker · Gradle · JUnit ·
-Serenity/Screenplay · Playwright · Git
+Serenity/Screenplay · Playwright · Cypress · Git
 
 ## Frentes
 
@@ -34,7 +34,6 @@ Screenplay en Java, TypeScript y móvil; escritorio, API y web.
 
 - [serenity-screenplay-saucedemo](https://github.com/cedaniel200/serenity-screenplay-saucedemo) — demo web de referencia con Serenity BDD
 - [appium-screenplay-pageobject](https://github.com/cedaniel200/appium-screenplay-pageobject) — automatización móvil
-- [screenplay-windows-application-driver](https://github.com/cedaniel200/screenplay-windows-application-driver) — automatización de escritorio
 - [serenity-screenplay-template](https://github.com/cedaniel200/serenity-screenplay-template) — plantilla de proyecto lista para reutilizar
 - [karate-api-demoblaze](https://github.com/cedaniel200/karate-api-demoblaze) — pruebas de API
 - [playwright-screenplay](https://github.com/cedaniel200/playwright-screenplay) — web con Playwright y TypeScript
