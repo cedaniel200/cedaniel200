@@ -27,6 +27,7 @@ Herramientas que usan modelos para razonar sobre código y datos.
 
 - [atlas-template](https://github.com/cedaniel200/atlas-template) — arnés de agentes y OpenSpec para proyectos de software
 - [machine-learning-demos](https://github.com/cedaniel200/machine-learning-demos) — demos de aprendizaje y análisis de datos en Python
+- [mini-rag](https://github.com/cedaniel200/mini-rag) — RAG pequeño sobre un documento, con arquitectura hexagonal, pruebas y CI
 
 ### Automatización de pruebas
 
